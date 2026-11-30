@@ -108,8 +108,7 @@ A larger, representative, independently verified dataset and more rigorous testi
 
 * **Organization:** CODTECH
 * **Domain:** Data Science
-* **Intern ID:** CITS9000
-* **Intern Name:** Sai Akshay Kumar Bezwada
+* **Intern ID:** CITS9036
+* **Intern Name:** Dulla V V Venkata Satyanarayana Swamy
 * **Internship Duration:** 8 weeks
-* **Project Number:** 26
 * **Project Name:** Deepfake Detection Tool
