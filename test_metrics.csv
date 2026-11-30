@@ -1,0 +1,2 @@
+test_accuracy,test_loss,training_images,testing_images,epochs
+0.699999988079071,0.5611318349838257,80,20,10
